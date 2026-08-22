@@ -1,0 +1,6 @@
+{
+  "name": "ARVICA Pitch Deck",
+  "description": "ارائه سرمایه‌گذاری سری A برای آرویکا — زیرساخت بالینی هوشمند برای آینده سلامت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

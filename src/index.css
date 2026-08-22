@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --color-arvica-bg: #000000;
+  --color-arvica-surface: #0A0A0F;
+  --color-arvica-panel: #12121A;
+  --color-arvica-card: #16161F;
+  --color-arvica-border: #2A2438;
+  --color-arvica-cyan: #00E5FF;
+  --color-arvica-purple: #A855F7;
+  --color-arvica-text: #FFFFFF;
+  --color-arvica-muted: #A1A1AA;
+}
+
+@layer base {
+  html {
+    font-size: 112.5%; /* 18px base — scales all rem text */
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  body {
+    font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+    background-color: #000000;
+    color: #FFFFFF;
+    direction: rtl;
+    overflow: hidden;
+  }
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', 'Vazirmatn', monospace;
+  direction: ltr;
+  unicode-bidi: embed;
+}
+
+.font-farsi {
+  font-family: 'Vazirmatn', system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2438;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00E5FF;
+}
+
+.deck-scroll {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  height: 100%;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.deck-scroll-content {
+  min-height: 100%;
+}
+
+/* Continuous page sections — natural height, sticky-nav offset */
+.page-section {
+  box-sizing: border-box;
+  scroll-margin-top: var(--header-h, 3.5rem);
+  border-bottom: 1px solid rgba(42, 36, 56, 0.55);
+  background-color: #000000;
+}
+
+.page-section:last-of-type {
+  border-bottom: none;
+}
+
+/* Chromium PDF capture mode (?pdf=1) */
+html.pdf-export-mode,
+body.pdf-export-mode {
+  overflow: visible !important;
+  height: auto !important;
+  background: #000000 !important;
+}
+
+.pdf-export-mode .no-print {
+  display: none !important;
+}
+
+.pdf-export-mode .deck-scroll,
+.pdf-export-mode .deck-scroll-content {
+  overflow: visible !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.pdf-export-mode .page-section {
+  scroll-margin-top: 0;
+  break-inside: avoid;
+}
+
+/* Print Styles for PDF Generation */
+@media print {
+  body {
+    background: #000000 !important;
+    color: #FFFFFF !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    overflow: visible !important;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+
+  .print-page-break {
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .slide-container {
+    width: 100vw !important;
+    height: 56.25vw !important;
+    max-height: 100vh !important;
+    overflow: hidden !important;
+  }
+}

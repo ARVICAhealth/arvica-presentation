@@ -3,12 +3,12 @@ import { Logo } from '../Logo';
 
 export function Slide2Name() {
   const acrostic = [
-    { letter: 'A', word: 'Access', farsi: 'دسترسی' },
-    { letter: 'R', word: 'Reliability', farsi: 'اعتماد' },
-    { letter: 'V', word: 'Vision', farsi: 'چشم‌انداز' },
+    { letter: 'A', word: 'Advanced', farsi: 'پیشرفته' },
+    { letter: 'R', word: 'Reliable', farsi: 'اطمینان' },
+    { letter: 'V', word: 'Vital', farsi: 'حیات' },
     { letter: 'I', word: 'Intelligence', farsi: 'هوشمندی' },
-    { letter: 'C', word: 'Connection', farsi: 'ارتباط' },
-    { letter: 'A', word: 'Advancement', farsi: 'پیشرفت' },
+    { letter: 'C', word: 'Clinical', farsi: 'بالینی' },
+    { letter: 'A', word: 'Architecture', farsi: 'معماری' },
   ];
 
   return (
@@ -42,12 +42,21 @@ export function Slide2Name() {
                   <span>{item.farsi}</span>
                   <span className="text-white/30 font-normal">|</span>
                   <span className="font-mono-num text-base md:text-lg text-[#00E5FF] font-semibold">
-                      {item.word}
-                    </span>
+                    {item.word}
+                  </span>
                 </span>
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="text-center space-y-1.5 sm:space-y-2 px-2">
+          <p className="text-sm sm:text-base md:text-lg font-semibold text-[#CBD5E1] leading-relaxed">
+            معماری بالینی هوشمند پیشرفته و مطمئن حیات محور
+          </p>
+          <p className="text-sm sm:text-base md:text-lg font-semibold text-[#00E5FF]/90 font-mono-num leading-relaxed">
+            Advanced and Reliable Vital Clinical Intelligent Architecture
+          </p>
         </div>
       </div>
     </SlideWrapper>

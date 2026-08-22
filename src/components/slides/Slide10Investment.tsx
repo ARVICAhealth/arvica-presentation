@@ -25,7 +25,7 @@ export function Slide10Investment() {
       slideNumber={7}
       category="درخواست مالی"
       title="چه چیزی می‌خواهیم"
-      subtitle="پیش‌نیازهای لازم جهت پیشبرد اهداف"
+      subtitle="پیش نیاز های اولیه برای پیشبرد اهداف"
     >
       <div className="flex flex-col gap-4">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">

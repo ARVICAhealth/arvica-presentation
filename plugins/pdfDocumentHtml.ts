@@ -29,12 +29,12 @@ function section(
 
 export function buildPresentationDocumentHtml(): string {
   const acrostic = [
-    ['A', 'Access', 'دسترسی'],
-    ['R', 'Reliability', 'اعتماد'],
-    ['V', 'Vision', 'چشم‌انداز'],
+    ['A', 'Advanced', 'پیشرفته'],
+    ['R', 'Reliable', 'اطمینان'],
+    ['V', 'Vital', 'حیات'],
     ['I', 'Intelligence', 'هوشمندی'],
-    ['C', 'Connection', 'ارتباط'],
-    ['A', 'Advancement', 'پیشرفت'],
+    ['C', 'Clinical', 'بالینی'],
+    ['A', 'Architecture', 'معماری'],
   ];
 
   const product1 = [
@@ -116,24 +116,18 @@ export function buildPresentationDocumentHtml(): string {
   const equity = [
     {
       name: 'حالت اول',
-      tag: 'کمترین ریسک',
-      investor: 'سخت‌افزار + نرم‌افزار + بیمه + ارتباطات فروش',
-      founders: 'طراحی و توسعه + هزینه دفتر کار + بدون حقوق + فروش',
-      invEq: '۱۰٪',
-      foundEq: '۹۰٪',
-    },
-    {
-      name: 'حالت دوم',
       tag: 'مدل پیشنهادی',
-      investor: 'سخت‌افزار + نرم‌افزار + بیمه + ارتباطات فروش + اجاره دفتر',
+      investor:
+        'سخت‌افزار + نرم‌افزار + بیمه + حداقل حقوق پایه + ارتباطات فروش + اجاره دفتر',
       founders: 'طراحی و توسعه + بدون حقوق + فروش',
       invEq: '۲۰٪',
       foundEq: '۸۰٪',
     },
     {
-      name: 'حالت سوم',
-      tag: 'بیشترین ریسک',
-      investor: 'سخت‌افزار + نرم‌افزار + بیمه + ارتباطات فروش + خرید دفتر + حقوق',
+      name: 'حالت دوم',
+      tag: '',
+      investor:
+        'سخت‌افزار + نرم‌افزار + بیمه + ارتباطات فروش + خرید دفتر + حقوق بیشتر',
       founders: 'طراحی و توسعه + فروش',
       invEq: '۳۰٪',
       foundEq: '۷۰٪',
@@ -142,19 +136,19 @@ export function buildPresentationDocumentHtml(): string {
 
   const phases = [
     [
-      'فاز ۱ : تا ۳ ماه',
+      'فاز ۱',
       'راه‌اندازی شرکت و اتمام ساخت محصول ۱',
       'تهیه ۲ عدد لپ‌تاپ، Cursor، Slack و Notion',
       'تهیه در اسرع وقت',
     ],
     [
-      'فاز ۲ : تا ۱ سال',
+      'فاز ۲',
       'فروش محصول ۱ و شروع ساخت محصول ۲',
       'تهیه کامل موارد باقی‌مانده OPEX و CAPEX و دفتر کار (در صورت وجود)',
-      'تهیه پس از ۶ ماه',
+      'تهیه در زمان توافقی',
     ],
     [
-      'فاز ۳ : بیشتر از ۱ سال',
+      'فاز ۳',
       'اتمام محصول ۱ و شروع ساخت محصولات ۳',
       'بزرگ‌تر کردن شرکت و افزایش دخل و خرج آن',
       'تهیه در صورت لزوم',
@@ -162,7 +156,7 @@ export function buildPresentationDocumentHtml(): string {
   ];
 
   const team = [
-    ['روح‌الله حیدری', 'سرمایه‌گذار اصلی و عضو هیئت‌مدیره'],
+    ['روح‌الله حیدری', 'سرمایه گذار اصلی و رئیس هیئت مدیره'],
     ['عرشیا فراهانی', 'بنیان‌گذار و CTO'],
     ['پارسا خسروانی', 'هم‌بنیان‌گذار و CEO'],
   ];
@@ -382,7 +376,13 @@ export function buildPresentationDocumentHtml(): string {
           )
           .join('')}
       </tbody>
-    </table>`
+    </table>
+    <p class="desc" style="margin-top:10px;text-align:center">
+      معماری بالینی هوشمند پیشرفته و مطمئن حیات محور
+    </p>
+    <p class="desc" style="text-align:center;color:#0ea5a8">
+      Advanced and Reliable Vital Clinical Intelligent Architecture
+    </p>`
   )}
 
   ${section(
@@ -478,7 +478,7 @@ export function buildPresentationDocumentHtml(): string {
   ${section(
     'چه چیزی می‌خواهیم',
     null,
-    'پیش‌نیازهای لازم جهت پیشبرد اهداف',
+    'پیش نیاز های اولیه برای پیشبرد اهداف',
     `<div class="two-col">
       <div class="card">
         <h4>CAPEX — سخت‌افزار (یک‌باره)</h4>
@@ -525,7 +525,7 @@ export function buildPresentationDocumentHtml(): string {
         ${equity
           .map(
             (e) => `<tr>
-            <td><strong>${escapeHtml(e.name)}</strong><br/><span class="muted">${escapeHtml(e.tag)}</span></td>
+            <td><strong>${escapeHtml(e.name)}</strong>${e.tag ? `<br/><span class="muted">${escapeHtml(e.tag)}</span>` : ''}</td>
             <td>${escapeHtml(e.investor)}</td>
             <td>${escapeHtml(e.founders)}</td>
             <td>${escapeHtml(e.invEq)}</td>

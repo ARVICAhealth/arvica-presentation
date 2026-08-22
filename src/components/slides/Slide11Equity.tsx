@@ -23,25 +23,12 @@ export function Slide11Equity() {
   const scenarios = [
     {
       name: 'حالت اول',
-      highlight: false,
-      investorSegments: [
-        { text: 'سخت‌افزار' },
-        { text: 'نرم‌افزار' },
-        { text: 'بیمه' },
-        { text: 'ارتباطات فروش' },
-      ] as Segment[],
-      foundersContribution: 'طراحی و توسعه + هزینه دفتر کار + بدون حقوق + فروش',
-      investorEquity: '۱۰٪',
-      foundersEquity: '۹۰٪',
-      tag: 'کمترین ریسک',
-    },
-    {
-      name: 'حالت دوم',
       highlight: true,
       investorSegments: [
         { text: 'سخت‌افزار' },
         { text: 'نرم‌افزار' },
         { text: 'بیمه' },
+        { text: 'حداقل حقوق پایه' },
         { text: 'ارتباطات فروش' },
         { text: 'اجاره دفتر', emphasize: true },
       ] as Segment[],
@@ -51,7 +38,7 @@ export function Slide11Equity() {
       tag: 'مدل پیشنهادی',
     },
     {
-      name: 'حالت سوم',
+      name: 'حالت دوم',
       highlight: false,
       investorSegments: [
         { text: 'سخت‌افزار' },
@@ -59,12 +46,11 @@ export function Slide11Equity() {
         { text: 'بیمه' },
         { text: 'ارتباطات فروش' },
         { text: 'خرید دفتر', emphasize: true },
-        { text: 'حقوق', emphasize: true },
+        { text: 'حقوق بیشتر', emphasize: true },
       ] as Segment[],
       foundersContribution: 'طراحی و توسعه + فروش',
       investorEquity: '۳۰٪',
       foundersEquity: '۷۰٪',
-      tag: 'بیشترین ریسک',
     },
   ];
 
@@ -75,7 +61,7 @@ export function Slide11Equity() {
       title="مدل‌های مشارکت"
       subtitle="روش‌های همکاری در شرکت و تخصیص سهام"
     >
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {scenarios.map((sc) => (
           <div
             key={sc.name}
@@ -87,15 +73,17 @@ export function Slide11Equity() {
           >
             <div className="flex items-center justify-between mb-4">
               <span className="text-lg font-black text-[#FFFFFF]">{sc.name}</span>
-              <span
-                className={`text-xs px-2 py-0.5 rounded font-bold ${
-                  sc.highlight
-                    ? 'bg-[#00E5FF] text-[#000000]'
-                    : 'bg-[#2A2438] text-[#94A3B8]'
-                }`}
-              >
-                {sc.tag}
-              </span>
+              {sc.tag && (
+                <span
+                  className={`text-xs px-2 py-0.5 rounded font-bold ${
+                    sc.highlight
+                      ? 'bg-[#00E5FF] text-[#000000]'
+                      : 'bg-[#2A2438] text-[#94A3B8]'
+                  }`}
+                >
+                  {sc.tag}
+                </span>
+              )}
             </div>
 
             <div className="space-y-3 flex-1">

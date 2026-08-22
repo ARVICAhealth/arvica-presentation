@@ -5,7 +5,6 @@ export function Slide12RoadmapTeam() {
   const phases = [
     {
       phase: 'فاز ۱',
-      timing: 'تا ۳ ماه',
       title: 'راه‌اندازی شرکت و اتمام ساخت محصول ۱',
       desc: 'تهیه ۲ عدد لپ‌تاپ، Cursor، Slack و Notion',
       cost: 'تهیه در اسرع وقت',
@@ -13,15 +12,13 @@ export function Slide12RoadmapTeam() {
     },
     {
       phase: 'فاز ۲',
-      timing: 'تا ۱ سال',
       title: 'فروش محصول ۱ و شروع ساخت محصول ۲',
       desc: 'تهیه کامل موارد باقی‌مانده OPEX و CAPEX و دفتر کار (در صورت وجود)',
-      cost: 'تهیه پس از ۶ ماه',
+      cost: 'تهیه در زمان توافقی',
       active: false,
     },
     {
       phase: 'فاز ۳',
-      timing: 'بیشتر از ۱ سال',
       title: 'اتمام محصول ۱ و شروع ساخت محصولات ۳',
       desc: 'بزرگ‌تر کردن شرکت و افزایش دخل و خرج آن',
       cost: 'تهیه در صورت لزوم',
@@ -32,7 +29,7 @@ export function Slide12RoadmapTeam() {
   const team = [
     {
       name: 'روح‌الله حیدری',
-      role: 'سرمایه‌گذار اصلی و عضو هیئت‌مدیره',
+      role: 'سرمایه گذار اصلی و رئیس هیئت مدیره',
       icon: Shield,
       badge: 'استراتژی و حاکمیت',
     },
@@ -64,14 +61,11 @@ export function Slide12RoadmapTeam() {
               key={idx}
               className="p-4 rounded-xl bg-[#0A0A10] border border-[#2A2438] hover:border-[#00E5FF]/40 transition-colors"
             >
-              <div className="flex items-center justify-between mb-2">
+              <div className="flex items-center mb-2">
                 <div className="flex items-center gap-1.5 text-sm font-bold text-[#00E5FF]">
                   <Calendar className="w-3.5 h-3.5" />
                   <span>{ph.phase}</span>
                 </div>
-                <span className="text-base text-[#94A3B8] bg-[#000000] px-2 py-0.5 rounded border border-[#2A2438]">
-                  {ph.timing}
-                </span>
               </div>
               <h4 className="text-base font-bold text-[#FFFFFF] mb-1">{ph.title}</h4>
               <p className="text-sm text-[#94A3B8] leading-relaxed">{ph.desc}</p>

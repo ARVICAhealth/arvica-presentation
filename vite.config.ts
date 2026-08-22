@@ -4,13 +4,20 @@ import path from 'path';
 import { defineConfig } from 'vite';
 import { pdfExportPlugin } from './plugins/pdfExportPlugin';
 
-export default defineConfig(() => {
+export default defineConfig(({ command }) => {
   return {
+    // GitHub Pages serves at https://aandpstartup.github.io/arvica-presentation/
+    base: command === 'build' ? '/arvica-presentation/' : '/',
     plugins: [react(), tailwindcss(), pdfExportPlugin()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
       },
+    },
+    build: {
+      // Deploy from branch → /docs (GitHub Pages)
+      outDir: 'docs',
+      emptyOutDir: true,
     },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.

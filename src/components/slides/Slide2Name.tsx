@@ -4,7 +4,7 @@ import { Logo } from '../Logo';
 export function Slide2Name() {
   const acrostic = [
     { letter: 'A', word: 'Access', farsi: 'دسترسی' },
-    { letter: 'R', word: 'Reliability', farsi: 'قابلیت اطمینان' },
+    { letter: 'R', word: 'Reliability', farsi: 'اعتماد' },
     { letter: 'V', word: 'Vision', farsi: 'چشم‌انداز' },
     { letter: 'I', word: 'Intelligence', farsi: 'هوشمندی' },
     { letter: 'C', word: 'Connection', farsi: 'ارتباط' },

@@ -30,7 +30,7 @@ function section(
 export function buildPresentationDocumentHtml(): string {
   const acrostic = [
     ['A', 'Access', 'دسترسی'],
-    ['R', 'Reliability', 'قابلیت اطمینان'],
+    ['R', 'Reliability', 'اعتماد'],
     ['V', 'Vision', 'چشم‌انداز'],
     ['I', 'Intelligence', 'هوشمندی'],
     ['C', 'Connection', 'ارتباط'],
@@ -486,7 +486,7 @@ export function buildPresentationDocumentHtml(): string {
           <li><span class="name">دو عدد لپ‌تاپ</span><span class="cost">~۱٬۵۰۰ میلیون تومان</span></li>
           <li><span class="name">دو عدد مک مینی</span><span class="cost">~۱٬۱۰۰ میلیون تومان</span></li>
           <li><span class="name">تجهیزات جانبی</span><span class="cost">~۴۰۰ میلیون تومان</span></li>
-          <li><span class="name"><strong>جمع کل</strong></span><span class="cost">~۳٬۰۰۰ میلیون تومان</span></li>
+          <li><span class="name"><strong>جمع کل</strong></span><span class="cost">~۳ میلیارد تومان</span></li>
         </ul>
       </div>
       <div class="card">

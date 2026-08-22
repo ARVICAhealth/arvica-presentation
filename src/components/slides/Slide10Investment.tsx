@@ -62,7 +62,7 @@ export function Slide10Investment() {
             <div className="mt-4 pt-3 border-t border-[#2A2438] flex items-center justify-between">
               <span className="text-sm text-[#94A3B8]">جمع کل:</span>
               <div className="text-base md:text-lg font-black text-[#00E5FF]">
-                ~۳٬۰۰۰ میلیون تومان
+                ~۳ میلیارد تومان
               </div>
             </div>
           </div>
